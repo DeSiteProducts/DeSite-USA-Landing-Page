@@ -1,7 +1,6 @@
 type GalvanizedModel = {
   model: string;
   bucketSize: string;
-  originalPrice: number;
   price: number;
   images: { src: string; alt: string }[];
 };
@@ -10,8 +9,7 @@ export const galvanizedModels: Record<string, GalvanizedModel> = {
   "108 ProScreen Galvanized": {
     "model": "108 ProScreen Galvanized",
     "bucketSize": "Design For Buckets Up To 108 inches",
-    "originalPrice": 20900,
-    "price": 19900,
+    "price": 20900,
     "images": [
       {
         "src": "/108Galvanized/108ProScreenGmain.webp",
@@ -46,8 +44,7 @@ export const galvanizedModels: Record<string, GalvanizedModel> = {
   "78 ProScreen Galvanized": {
     "model": "78 ProScreen Galvanized",
     "bucketSize": "Design For Buckets Up To 82 inches",
-    "originalPrice": 14900,
-    "price": 13900,
+    "price": 14900,
     "images": [
       {
         "src": "/78Galvanized/78ProScreenGalmain.webp",
@@ -82,8 +79,7 @@ export const galvanizedModels: Record<string, GalvanizedModel> = {
   "68 ProScreen Galvanized": {
     "model": "68 ProScreen Galvanized",
     "bucketSize": "Design For Buckets Up To 66 inches",
-    "originalPrice": 8900,
-    "price": 7900,
+    "price": 8900,
     "images": []
   }
 };
