@@ -202,12 +202,12 @@ export function getLeadValueAndCurrency(
 } {
   const currency: "USD" | "CAD" = country === "Canada" ? "CAD" : "USD";
   const prices: Record<string, { USD: string; CAD: string }> = {
-    "108 ProScreen": { USD: "19900", CAD: "21500" },
-    "78 ProScreen": { USD: "13900", CAD: "13500" },
-    "68 ProScreen": { USD: "7900", CAD: "8500" },
+    "108 ProScreen": { USD: "19900", CAD: "22500" },
+    "78 ProScreen": { USD: "13900", CAD: "14500" },
+    "68 ProScreen": { USD: "7900", CAD: "9500" },
     "108 Grizzly": { USD: "14900", CAD: "14500" },
-    "78 Grizzly": { USD: "7900", CAD: "8500" },
-    "SLG 56": { USD: "4500", CAD: "4700" },
+    "78 Grizzly": { USD: "7900", CAD: "9500" },
+    "SLG 56": { USD: "4500", CAD: "4900" },
   };
   const selected = prices[recommendedModel];
 
